@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "126127825732",
+    "project_id": "mobile-data-sync",
+    "storage_bucket": "mobile-data-sync.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:126127825732:android:b6cea2da66186c9d8bad11",
+        "android_client_info": {
+          "package_name": "com.example.mobile_data_sync"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWrVBIZgV3OllpNQpghRyqsHs97B-5nvQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
