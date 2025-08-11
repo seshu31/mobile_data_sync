@@ -4,12 +4,20 @@ import 'firebase_options.dart';
 import 'screens/login_screen.dart';
 import 'screens/register_screen.dart';
 import 'screens/home_screen.dart';
+import 'services/hive_service.dart';
+import 'services/data_sync_service.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  
+  // Initialize Firebase
   await Firebase.initializeApp(
     options: DefaultFirebaseOptions.currentPlatform,
   );
+  
+  // Initialize Hive
+  await HiveService.initialize();
+  
   runApp(const MyApp());
 }
 
@@ -30,4 +38,9 @@ class MyApp extends StatelessWidget {
       },
     );
   }
+}
+
+// Ensure cleanup when app is terminated
+void disposeApp() {
+  DataSyncService.dispose();
 }
